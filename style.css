@@ -1,0 +1,122 @@
+:root {
+    --color-percent: rgb(122, 43, 43);
+    --sidebar-text: white;
+    --skill-bar-color: #ffd0d0;
+    --header-color: black;
+    --font-text: "Audiowide", sans-serif;
+    --sidebar-start: rgb(75, 17, 17);
+    --sidebar-end: black;
+    --body-bg-color: white;
+    --main-text-color: black ;
+    --border-bottom-main-text: black ;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-percent: #b94a4a;
+        --sidebar-text: #e6e1dc;
+        --skill-bar-color: #493333;
+        --header-color: #090909;
+        --sidebar-start: #350b0b;
+        --sidebar-end: #080808;
+        --body-bg-color: #181818;
+        --main-text-color: white ;
+        --border-bottom-main-text: black ;
+
+    }
+}
+
+body {
+    margin: 0;
+    background-color: var(--body-bg-color);
+    font-family: var(--font-text);
+}
+
+header {
+    height: 2rem;
+    background-color: var(--header-color);
+}
+
+
+
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10rem;
+    min-height: 100vh;
+}
+
+.sidebar {
+    display: flex;
+    flex-grow: 1;
+    flex-basis: 500px;
+    background: linear-gradient(to right, var(--sidebar-start), var(--sidebar-end));
+    align-items: center;
+    flex-direction: column;
+}
+
+.sidebar img {
+    padding: 2rem;
+    max-width: 50%;
+    object-fit: cover;
+    border-radius: 50%;
+    border-bottom: 1rem;
+}
+
+aside {
+    color: var(--sidebar-text)
+}
+
+.skill-bar {
+    background-color: var(--skill-bar-color);
+    border-radius: 10px;
+    height: 12px;
+    overflow: hidden;
+    width: 15rem;
+}
+
+.skill-progress {
+    background-color: var(--color-percent);
+    height: 100%;
+}
+
+main {
+    flex-grow: 999;
+    flex-basis: 0;
+    min-width: 50%;
+    color: var(--main-text-color);
+}
+
+h1 {
+    margin-top: 100px;
+}
+
+main h2 {
+    margin-bottom: 50px;
+}
+
+li {
+    margin-bottom: 15px;
+}
+
+ul h3 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.main section {
+    border-bottom: 1px solid var(--border-bottom-main-text);
+    max-width: 40rem;
+}
+
+.audiowide-regular {
+  font-family: var(--font-text);
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+
+
