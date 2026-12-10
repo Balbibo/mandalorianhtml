@@ -1,0 +1,4 @@
+- [ ] Validator.nu: 0 röda fel: klart
+- [ ] WAVE: 0 errors, landmärkena ser rätt ut: klart
+- [ ] Slow 3G: sidan är användbar, texten syns direkt: ser bra ut
+- [ ] Mobilvy: sidofältet staplar sig, inget skjuter utanför skärmen: perfekt
